@@ -1,0 +1,7 @@
+# POC 运行时产物（含账号/资源 ID，不应提交）
+.poc-state
+app.zip
+
+# 本地环境
+.DS_Store
+*.log
